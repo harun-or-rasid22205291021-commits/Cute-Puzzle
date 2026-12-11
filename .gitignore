@@ -38,3 +38,4 @@ crashlytics-build.properties
 
 # installer file (not part of the game)
 *.exe
+Download/build_log.txt
